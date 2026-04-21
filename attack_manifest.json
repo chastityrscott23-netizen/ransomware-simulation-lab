@@ -1,0 +1,26 @@
+{
+  "simulation_time_utc": "2026-04-21T07:27:27.947171Z",
+  "extension_used": ".locked",
+  "files": [
+    {
+      "original_name": "Finance_Q1_Report.txt",
+      "simulated_name": "Finance_Q1_Report.txt.locked"
+    },
+    {
+      "original_name": "HR_Payroll_Summary.txt",
+      "simulated_name": "HR_Payroll_Summary.txt.locked"
+    },
+    {
+      "original_name": "Operations_Vendor_List.txt",
+      "simulated_name": "Operations_Vendor_List.txt.locked"
+    },
+    {
+      "original_name": "Security_Awareness_Notes.txt",
+      "simulated_name": "Security_Awareness_Notes.txt.locked"
+    },
+    {
+      "original_name": "IT_Asset_Inventory.txt",
+      "simulated_name": "IT_Asset_Inventory.txt.locked"
+    }
+  ]
+}

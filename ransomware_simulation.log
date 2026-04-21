@@ -1,0 +1,23 @@
+2026-04-21 07:27:26,183 | INFO | Creating lab files in: /mnt/data/ransomware-simulation-lab/lab_environment
+2026-04-21 07:27:26,184 | INFO | Created sample file: Finance_Q1_Report.txt
+2026-04-21 07:27:26,184 | INFO | Created sample file: HR_Payroll_Summary.txt
+2026-04-21 07:27:26,184 | INFO | Created sample file: Operations_Vendor_List.txt
+2026-04-21 07:27:26,184 | INFO | Created sample file: Security_Awareness_Notes.txt
+2026-04-21 07:27:26,184 | INFO | Created sample file: IT_Asset_Inventory.txt
+2026-04-21 07:27:26,185 | INFO | Lab setup complete.
+2026-04-21 07:27:27,946 | INFO | Starting safe ransomware simulation in: /mnt/data/ransomware-simulation-lab/lab_environment
+2026-04-21 07:27:27,947 | WARNING | Simulated impact on file: Finance_Q1_Report.txt -> Finance_Q1_Report.txt.locked
+2026-04-21 07:27:27,947 | WARNING | Simulated impact on file: HR_Payroll_Summary.txt -> HR_Payroll_Summary.txt.locked
+2026-04-21 07:27:27,947 | WARNING | Simulated impact on file: Operations_Vendor_List.txt -> Operations_Vendor_List.txt.locked
+2026-04-21 07:27:27,948 | WARNING | Simulated impact on file: Security_Awareness_Notes.txt -> Security_Awareness_Notes.txt.locked
+2026-04-21 07:27:27,948 | WARNING | Simulated impact on file: IT_Asset_Inventory.txt -> IT_Asset_Inventory.txt.locked
+2026-04-21 07:27:27,948 | INFO | Wrote manifest: attack_manifest.json
+2026-04-21 07:27:27,948 | WARNING | Created mock ransom note: README_RESTORE_FILES.txt
+2026-04-21 07:27:27,948 | INFO | Simulation complete. Review the lab directory and logs.
+2026-04-21 07:27:29,721 | INFO | Starting restore process in: /mnt/data/ransomware-simulation-lab/lab_environment
+2026-04-21 07:27:29,722 | INFO | Restored file: Finance_Q1_Report.txt.locked -> Finance_Q1_Report.txt
+2026-04-21 07:27:29,723 | INFO | Restored file: HR_Payroll_Summary.txt.locked -> HR_Payroll_Summary.txt
+2026-04-21 07:27:29,723 | INFO | Restored file: Operations_Vendor_List.txt.locked -> Operations_Vendor_List.txt
+2026-04-21 07:27:29,723 | INFO | Restored file: Security_Awareness_Notes.txt.locked -> Security_Awareness_Notes.txt
+2026-04-21 07:27:29,723 | INFO | Restored file: IT_Asset_Inventory.txt.locked -> IT_Asset_Inventory.txt
+2026-04-21 07:27:29,723 | INFO | Restore complete.
